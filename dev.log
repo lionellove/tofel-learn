@@ -1,0 +1,23 @@
+
+> tofel-train@0.1.0 dev
+> next dev
+
+▲ Next.js 16.3.2 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://169.254.83.107:3000
+✓ Ready in 2.7s
+✓ Running next.config.ts took 33ms
+
+ GET / 200 in 2.2s (next.js: 2.0s, application-code: 160ms)
+ GET /reading 200 in 298ms (next.js: 246ms, application-code: 51ms)
+ GET /reading/cave-art-in-europe 200 in 604ms (next.js: 560ms, application-code: 43ms)
+ GET /writing 200 in 262ms (next.js: 221ms, application-code: 41ms)
+ GET /writing/acd-1 200 in 618ms (next.js: 576ms, application-code: 42ms)
+ GET /history 200 in 196ms (next.js: 166ms, application-code: 30ms)
+ GET /import 200 in 252ms (next.js: 216ms, application-code: 36ms)
+ POST /api/grade 500 in 353ms (next.js: 339ms, application-code: 15ms)
+ GET / 200 in 71ms (next.js: 6ms, application-code: 65ms)
+ GET /reading 200 in 38ms (next.js: 10ms, application-code: 28ms)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+ GET /reading/passage/a-warm-blooded-turtle 200 in 929ms (next.js: 884ms, application-code: 45ms)
+[?25h

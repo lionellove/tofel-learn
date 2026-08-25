@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f7f4ed;
+  --surface: #fffdf8;
+  --ink: #1c2a24;
+  --ink-soft: #52635b;
+  --line: #ddd6c8;
+  --pine: #1e5c46;
+  --pine-deep: #123c2d;
+  --amber: #c2571c;
+  --amber-soft: #f3e0cf;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-pine: var(--pine);
+  --color-pine-deep: var(--pine-deep);
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --font-display: var(--font-fraunces);
+  --font-sans: var(--font-instrument);
+  --font-mono: var(--font-jetbrains);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(1200px 500px at 85% -10%, rgba(30, 92, 70, 0.08), transparent),
+    var(--paper);
+  color: var(--ink);
+}
+
+::selection {
+  background: var(--amber-soft);
+}
+
+.exam-scroll::-webkit-scrollbar {
+  width: 10px;
+}
+.exam-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.exam-scroll::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 8px;
+}

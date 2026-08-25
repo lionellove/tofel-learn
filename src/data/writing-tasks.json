@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ind-1",
+    "type": "independent",
+    "title": "Independent Writing · 教育类",
+    "prompt": "Do you agree or disagree with the following statement? Students learn more effectively when they study in groups than when they study alone. Use specific reasons and examples to support your answer.",
+    "minutes": 30
+  },
+  {
+    "id": "ind-2",
+    "type": "independent",
+    "title": "Independent Writing · 生活选择类",
+    "prompt": "Some people prefer to live in a small town, while others prefer to live in a big city. Which do you prefer? Use specific reasons and examples to develop your essay.",
+    "minutes": 30
+  },
+  {
+    "id": "ind-3",
+    "type": "independent",
+    "title": "Independent Writing · 工作类",
+    "prompt": "Do you agree or disagree with the following statement? It is better to work for a large company than for a small company. Use specific reasons and examples to support your answer.",
+    "minutes": 30
+  },
+  {
+    "id": "acd-1",
+    "type": "academic",
+    "title": "Academic Discussion · AI 与教育",
+    "prompt": "Professor: This week we discussed the role of artificial intelligence in education. Some argue that AI tutoring tools help students learn at their own pace; others worry that reliance on AI weakens critical thinking. Before our next class, post your response: Should universities allow students to use AI tools to complete assignments?\n\nClaire: I think AI should be allowed. It gives instant feedback and helps students who cannot afford private tutors.\n\nAndrew: I disagree. When students let AI do the thinking, they never build their own reasoning skills. Universities should ban it for graded work.",
+    "minutes": 10
+  },
+  {
+    "id": "acd-2",
+    "type": "academic",
+    "title": "Academic Discussion · 远程办公",
+    "prompt": "Professor: Today we talked about remote work. Many companies now let employees work from home several days a week. Supporters say it raises productivity and saves commuting time; critics say it harms teamwork and company culture. Here is my question: Does remote work make employees more or less effective overall?\n\nRachel: Remote work clearly makes people more effective. Without long commutes and office distractions, employees have more focused time for deep work.\n\nTom: I see it differently. New employees especially suffer — they learn by watching colleagues, and that disappears at home. Effectiveness drops over time.",
+    "minutes": 10
+  },
+  {
+    "id": "int-1",
+    "type": "integrated",
+    "title": "Integrated Writing · 恐龙是否为温血动物",
+    "prompt": "Summarize the points made in the lecture, being sure to explain how they challenge the specific theories presented in the reading passage.",
+    "reading": [
+      "Paleontologists have long debated whether dinosaurs were warm-blooded like modern birds and mammals or cold-blooded like reptiles. Several lines of evidence suggest that dinosaurs were endothermic (warm-blooded).",
+      "First, dinosaurs had an erect stance, with legs positioned directly beneath the body like those of mammals, rather than splayed to the sides like those of reptiles. An erect posture is typically associated with the high-energy lifestyle characteristic of warm-blooded animals.",
+      "Second, microscopic analysis of dinosaur bones shows dense networks of blood vessels, similar to the bone structure of modern warm-blooded animals and very different from the sparse vascularization found in cold-blooded reptiles.",
+      "Third, some dinosaurs were found at high latitudes and even within the Arctic Circle. Endothermic animals maintain constant body temperature regardless of external conditions, so only warm-blooded creatures could survive long periods of darkness and cold at such latitudes."
+    ],
+    "transcript": [
+      "Professor: The idea that dinosaurs were warm-blooded has attracted many supporters, but each of the arguments you just read has serious weaknesses.",
+      "First, consider the erect stance. Recent studies show that leg posture tells us little about metabolism. Some modern cold-blooded animals also hold their legs beneath the body, and posture may simply reflect body size rather than physiology.",
+      "Second, the bone structure argument is problematic. Growth rings in dinosaur bones reveal patterns of alternating fast and slow growth. Warm-blooded animals grow continuously at a steady rate. These interrupted growth rings are actually typical of reptiles, which grow quickly in warm seasons and slowly in cool ones.",
+      "Third, about the Arctic fossils. Remember, climates were much milder during the Mesozoic era. Even high-latitude regions rarely froze, so dinosaurs did not need internal heat production to survive there. Moreover, many of these animals migrated seasonally, just as modern caribou do."
+    ],
+    "minutes": 20
+  }
+]

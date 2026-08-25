@@ -1,0 +1,175 @@
+[
+  {
+    "id": "cave-art-in-europe",
+    "title": "Cave Art in Europe",
+    "source": "demo",
+    "paragraphs": [],
+    "wordCount": 629,
+    "minutes": 18,
+    "questions": [
+      {
+        "id": "cae-1",
+        "stem": "The passage suggests that painting may have first developed on which continent?",
+        "options": ["Europe", "Africa", "Australia", "Asia"],
+        "answer": [2],
+        "explanation": "第 3–5 段指出非洲的石板画约有 28,000 年历史，而澳大利亚的岩画可能有 30,000 甚至 60,000 年历史，暗示绘画可能最早出现在澳大利亚。"
+      },
+      {
+        "id": "cae-2",
+        "stem": "According to Ucko and Rosenfeld, which of the following is NOT one of the three locations of paintings they identified?",
+        "options": [
+          "Inhabited rock shelters and cave entrances",
+          "Galleries immediately off inhabited areas",
+          "The inner reaches of caves",
+          "Open-air cliffs facing the sea"
+        ],
+        "answer": [3],
+        "explanation": "文中列出的三个地点是：居住的岩棚与洞口、紧邻居住区的洞廊、洞穴深处，未提及海边露天悬崖。"
+      },
+      {
+        "id": "cae-3",
+        "stem": "Why does the author mention chips in the painted figures?",
+        "options": [
+          "To show the paintings were damaged over time",
+          "To support the theory that painting was linked to hunting luck",
+          "To prove the paintings were made with spears",
+          "To explain how the paintings were dated"
+        ],
+        "answer": [1],
+        "explanation": "第 7–8 段：颜料人物上的缺口可能是投掷的矛造成的，这被用来支持『提高狩猎运气』的理论。"
+      },
+      {
+        "id": "cae-4",
+        "stem": "What weakness in the hunting-luck theory does the author point out?",
+        "options": [
+          "Most animals painted show no signs of being speared",
+          "The chips could have been made by natural erosion",
+          "Hunting was not important to Upper Paleolithic people",
+          "Similar chips appear on non-animal paintings"
+        ],
+        "answer": [0],
+        "explanation": "第 9 段：如果提高狩猎运气是主要动机，很难解释为什么只有少数画有被矛击中的痕迹。"
+      },
+      {
+        "id": "cae-5",
+        "stem": "According to Rice and Paterson, wild cattle and horses were portrayed more often than expected because they were:",
+        "options": [
+          "easier to domesticate",
+          "larger and heavier than other animals",
+          "sacred to the painters",
+          "found close to the caves"
+        ],
+        "answer": [1],
+        "explanation": "第 13 段：野牛和马被更频繁地描绘，可能因为它们比环境中其他动物更大、更重（肉和皮毛的价值更高）。"
+      },
+      {
+        "id": "cae-6",
+        "stem": "The word 'unpredictability' in the passage is closest in meaning to:",
+        "options": ["strength", "speed", "uncertainty of behavior", "fearlessness"],
+        "answer": [2],
+        "explanation": "unpredictability 指行为不可预测，与前文 size、speed、natural weapons 并列，都是令画家畏惧的特征。"
+      },
+      {
+        "id": "cae-7",
+        "stem": "What happened to art in the period after the Upper Paleolithic?",
+        "options": [
+          "It stopped depicting animals when hunting declined",
+          "It became confined to cave paintings",
+          "It focused more on hunting scenes",
+          "It disappeared entirely"
+        ],
+        "answer": [0],
+        "explanation": "第 17–18 段：当获取食物不再依赖猎捕大型动物后，艺术不再以动物描绘为中心。"
+      },
+      {
+        "id": "cae-8",
+        "stem": "Marshack's interpretation of engraved notation implies that Upper Paleolithic people:",
+        "options": [
+          "traded extensively with neighboring groups",
+          "were capable of complex thought",
+          "domesticated animals very early",
+          "built permanent settlements"
+        ],
+        "answer": [1],
+        "explanation": "第 21–22 段：如果刻痕确实用于记录月相，说明上旧石器时代的人具备复杂思维能力并有意识地观察环境。"
+      }
+    ]
+  },
+  {
+    "id": "the-origins-of-writing",
+    "title": "The Origins of Writing",
+    "source": "demo",
+    "paragraphs": [],
+    "wordCount": 652,
+    "minutes": 18,
+    "questions": [
+      {
+        "id": "tow-1",
+        "stem": "Why were clay tablets more likely than papyrus to survive to modern times?",
+        "options": [
+          "They were stored in special archives",
+          "Fire baked them harder instead of destroying them",
+          "They were buried deep underground on purpose",
+          "They were copied repeatedly by scribes"
+        ],
+        "answer": [1],
+        "explanation": "第 5–6 段：对纸草致命的火只会把黏土板烧得更坚硬，反而使其更耐久。"
+      },
+      {
+        "id": "tow-2",
+        "stem": "The word 'durable' in the passage is closest in meaning to:",
+        "options": ["affordable", "long-lasting", "portable", "legible"],
+        "answer": [1],
+        "explanation": "durable 意为耐久的，与后文火烤后 'even more durable' 呼应。"
+      },
+      {
+        "id": "tow-3",
+        "stem": "Cuneiform writing is characterized by:",
+        "options": [
+          "pictographs of animals and people",
+          "wedge-shaped marks incised with a stylus",
+          "alphabetical letters borrowed from Egypt",
+          "elaborate curved scripts carved in stone"
+        ],
+        "answer": [1],
+        "explanation": "第 9 段：楔形文字由简单的楔形和线条构成，用芦苇或木制笔在软泥板上压刻而成。"
+      },
+      {
+        "id": "tow-4",
+        "stem": "Why was literacy largely limited to scribes in Mesopotamia?",
+        "options": [
+          "Writing was forbidden to common people",
+          "Only scribes owned clay tablets",
+          "Mastering the complex signs required long training",
+          "Scribes controlled all trade and government"
+        ],
+        "answer": [2],
+        "explanation": "第 11 段：数百种符号组合的学习需要长期训练，因此识字仅限于专业的书吏阶层。"
+      },
+      {
+        "id": "tow-5",
+        "stem": "According to the passage, the earliest clay tablets contained:",
+        "options": [
+          "epic literature",
+          "royal decrees",
+          "simple records of goods and quantities",
+          "school textbooks"
+        ],
+        "answer": [2],
+        "explanation": "第 14–15 段：最早的泥板内容是简单记事——书写最初是原始的记账形式。"
+      },
+      {
+        "id": "tow-6",
+        "stem": "What can be inferred about Sumerian after it ceased to be spoken?",
+        "options": [
+          "It was kept alive as a literary language, like Latin in Europe",
+          "It was immediately replaced by Akkadian everywhere",
+          "Its script fell out of use within a generation",
+          "It survived only in spoken folk traditions"
+        ],
+        "answer": [0],
+        "explanation": "第 13 段：苏美尔语作为文学语言被巴比伦人、亚述人等保留，如同罗马帝国覆灭后欧洲人保留拉丁语。"
+      }
+    ]
+  }
+]
